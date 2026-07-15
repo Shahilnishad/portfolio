@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shahil Nishad | Java Developer | Software Engineer Portfolio</title>
+
+
+    <!-- <link rel="icon" type="image/png" href="assets/images/favicon.png"> -->
+
+    <meta name="description"
+        content="Official portfolio of Shahil Nishad, a Java Developer passionate about building scalable applications, solving DSA problems, and creating modern web projects.">
+
+    <meta name="keywords" content="Shahil Nishad, Java Developer, Software Engineer, Portfolio, DSA, Web Developer">
+
+    <meta name="author" content="Shahil Nishad">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#6366F1">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Shahil Nishad | Java Developer">
+
+    <meta property="og:description" content="Explore my portfolio and Java projects.">
+
+    <meta property="og:image" content="assets/images/profile.jpg">
+
+    <meta property="og:type" content="website">
+
+
+    <!-- Twitter -->
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:title" content="Shahil Nishad | Java Developer">
+
+    <meta name="twitter:description" content="Java Developer Portfolio">
+
+    <meta name="twitter:image" content="assets/images/profile.jpg">
+
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <link rel="apple-touch-icon" href="assets/images/favicon.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar" aria-label="Main Navigation">
+
+            <a href="#home" class="logo">
+                Shahil<span>.</span>
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <a href="assets/resume/Shahil_Nishad_Resume.pdf" class="resume-btn" target="_blank">
+                Resume
+            </a>
+
+            <div class="menu-toggle">
+
+                <i class="fas fa-bars"></i>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-left">
+
+            <p class="greeting">
+                👋 Hello, I'm
+            </p>
+
+            <h1>
+                Shahil Nishad
+            </h1>
+
+            <h2>
+                <span class="typing"></span>
+            </h2>
+
+            <p class="hero-description">
+
+                Building scalable Java applications,
+                exploring Data Structures & Algorithms,
+                and turning ideas into real-world software.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn-primary">
+                    View Projects
+                </a>
+
+                <a href="assets/resume/Shahil_Nishad_Resume.pdf" class="btn-secondary" download>
+                    Download Resume
+                </a>
+
+            </div>
+
+            <div class="social-icons">
+
+                <a href="https://github.com/Shahilnishad" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/shahil-nishad-10870b35a/" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:shahilnishad1901@email.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="hero-right">
+
+            <div class="profile-card">
+
+                <img src="assets/images/profile.png" alt="Shahil Nishad">
+
+                <!-- <div class="tech-icon java">
+                    <i class="fa-brands fa-java"></i>
+                </div>
+
+                <div class="tech-icon html">
+                    <i class="fa-brands fa-html5"></i>
+                </div>
+
+                <div class="tech-icon css">
+                    <i class="fa-brands fa-css3-alt"></i>
+                </div>
+
+                <div class="tech-icon js">
+                    <i class="fa-brands fa-js"></i>
+                </div>
+
+                <div class="tech-icon git">
+                    <i class="fa-brands fa-git-alt"></i>
+                </div> -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Future Sections -->
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="about hidden reveal">
+
+        <div class="section-heading">
+
+            <span>GET TO KNOW</span>
+
+            <h2>About Me</h2>
+
+        </div>
+
+        <div class="about-container">
+
+            <!-- LEFT -->
+
+            <div class="code-card">
+
+                <div class="code-header">
+
+                    <span class="red"></span>
+                    <span class="yellow"></span>
+                    <span class="green"></span>
+
+                </div>
+
+                <pre><code>
+class Developer {
+
+    String name = "Shahil";
+
+    String role = "Java Developer";
+
+    String[] skills = {
+
+        "Java",
+        "DSA",
+        "HTML",
+        "CSS",
+        "JavaScript"
+
+    };
+
+    boolean learning = true;
+
+}
+</code></pre>
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="about-content">
+
+                <h3>Hello 👋 I'm Shahil Nishad</h3>
+
+                <p>
+
+                    I'm a Computer Science Engineering student passionate
+                    about Java Development, Web Development and
+                    Data Structures & Algorithms.
+
+                </p>
+
+                <p>
+
+                    I enjoy building real-world projects, writing clean code,
+                    and continuously learning new technologies.
+                    My goal is to become a Software Engineer and create
+                    products that solve real problems.
+
+                </p>
+
+                <div class="about-cards">
+
+                    <div class="about-card">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                        <h4>Education</h4>
+
+                        <p>B.Tech CSE</p>
+
+                    </div>
+
+                    <div class="about-card">
+
+                        <i class="fa-solid fa-code"></i>
+
+                        <h4>Learning</h4>
+
+                        <p>Java • DSA • Web</p>
+
+                    </div>
+
+                    <div class="about-card">
+
+                        <i class="fa-solid fa-bullseye"></i>
+
+                        <h4>Goal</h4>
+
+                        <p>Software Engineer</p>
+
+                    </div>
+
+                    <div class="about-card">
+
+                        <i class="fa-solid fa-diagram-project"></i>
+
+                        <h4>Projects</h4>
+
+                        <p>Real World Apps</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills" class="skills hidden reveal">
+
+        <div class="section-heading">
+
+            <span>MY EXPERTISE</span>
+
+            <h2>Skills</h2>
+
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <i class="fa-brands fa-java"></i>
+                <h3>Java</h3>
+                <p>Core Java • OOP • Collections</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+                <p>Semantic & Responsive</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+                <p>Flexbox • Grid • Animations</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>ES6 • DOM • API</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-brands fa-git-alt"></i>
+                <h3>Git</h3>
+                <p>Version Control</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>MySQL</h3>
+                <p>Database Management</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section id="projects" class="projects hidden reveal">
+
+        <div class="section-heading">
+
+            <span>MY WORK</span>
+
+            <h2>Featured Projects</h2>
+
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="assets/images/project1.png" alt="Student Management System">
+
+                </div>
+
+                <div class="project-content">
+
+                    <h3>Student Management System</h3>
+
+                    <p>
+                        A Java desktop application to manage student records,
+                        built using Java, Swing, OOP and File Handling.
+                    </p>
+
+                    <div class="tech-stack">
+
+                        <span>Java</span>
+                        <span>Swing</span>
+                        <span>OOP</span>
+
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="#" class="live-btn">
+                            Live Demo
+                        </a>
+
+                        <a href="#" class="github-btn">
+                            GitHub
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 2 -->
+
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="assets/images/project2.png" alt="Portfolio Website">
+
+                </div>
+
+                <div class="project-content">
+
+                    <h3>Portfolio Website</h3>
+
+                    <p>
+                        A modern responsive portfolio built with HTML,
+                        CSS and JavaScript featuring smooth animations.
+                    </p>
+
+                    <div class="tech-stack">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="#" class="live-btn">
+                            Live Demo
+                        </a>
+
+                        <a href="#" class="github-btn">
+                            GitHub
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Project 3 -->
+
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="assets/images/project3.png" alt="Flappy Bird Game">
+
+                </div>
+
+                <div class="project-content">
+
+                    <h3>Flappy Bird Game</h3>
+
+                    <p>
+                        A Java Swing game inspired by Flappy Bird with
+                        animations, collision detection and scoring.
+                    </p>
+
+                    <div class="tech-stack">
+
+                        <span>Java</span>
+                        <span>Swing</span>
+                        <span>Game Dev</span>
+
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="#" class="live-btn">
+                            Live Demo
+                        </a>
+
+                        <a href="#" class="github-btn">
+                            GitHub
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="contact hidden reveal">
+
+        <div class="section-heading">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>Contact Me</h2>
+
+        </div>
+
+        <div class="contact-container">
+
+            <!-- Left Side -->
+
+            <div class="contact-info">
+
+                <div class="contact-card">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <h3>Email</h3>
+
+                    <p>shahilnishad1901@email.com</p>
+
+                </div>
+
+                <div class="contact-card">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <h3>Phone</h3>
+
+                    <p>+91 9616508714</p>
+
+                </div>
+
+                <div class="contact-card">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <h3>Location</h3>
+
+                    <p>India</p>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+
+
+
+            <form class="contact-form" id="contact-form">
+
+                <input type="text" name="user_name" placeholder="Your Name" required>
+
+                <input type="email" name="user_email" placeholder="Your Email" required>
+
+                <input type="text" name="subject" placeholder="Subject" required>
+
+                <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer hidden reveal">
+
+        <div class="footer-content">
+
+            <h2>Shahil<span>.</span></h2>
+
+            <p>
+                Java Developer • Problem Solver • Lifelong Learner
+            </p>
+
+            <div class="footer-social">
+
+                <a href="https://github.com/Shahilnishad" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/shahil-nishad-10870b35a/" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="mailto:shahilnishad1901@email.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+
+            </div>
+
+            <div class="footer-line"></div>
+
+            <p class="copyright">
+
+                © 2026 Shahil Nishad. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= BACK TO TOP ================= -->
+
+    <button id="backToTop">
+
+        <i class="fas fa-arrow-up"></i>
+
+    </button>
+    <!-- JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
